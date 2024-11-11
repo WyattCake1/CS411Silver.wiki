@@ -1,4 +1,5 @@
-Welcome to the CS411Silver wiki!
+Welcome to the CS411 Team Silver wiki!
+
 Author: Berhan Clark
 
 1. Home
