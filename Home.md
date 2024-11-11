@@ -7,7 +7,6 @@ CS 411 Team Silver : RoleCall
 Members:
 
 Havelz - Berhan Clark - [bclarr006@odu.edu](mailto:bclarr006@odu.edu)
-
 childerssw - Sebastian Childers - [schil010@odu.edu](mailto:schil010@odu.edu)
 
 BradleyCDHampton - Bradley Hampton - [bhamp005@odu.edu](mailto:bhamp005@odu.edu)
