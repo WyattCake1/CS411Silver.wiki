@@ -4,7 +4,8 @@ Author: Berhan Clark
 
 1. Home
 
-CS 411 Team Silver : RoleCall
+RoleCall
+
 Members:
 
 Havelz - Berhan Clark - [bclarr006@odu.edu](mailto:bclarr006@odu.edu)
