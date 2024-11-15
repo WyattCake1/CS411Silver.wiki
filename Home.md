@@ -1,10 +1,10 @@
 Welcome to the CS411 Team Silver wiki!
 
-Author: Berhan Clark
+**Author:** Berhan Clark
 
 1. Home
 
-Members:
+**Members:**
 
 Havelz - Berhan Clark - [bclarr006@odu.edu](mailto:bclarr006@odu.edu)
 
