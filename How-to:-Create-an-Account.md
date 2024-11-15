@@ -1,3 +1,0 @@
-**Author**: Bradley Hampton
-
-TODO
