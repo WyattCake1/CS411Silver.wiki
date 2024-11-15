@@ -1,5 +1,6 @@
-**Authors:** Wyatt Cake, Chris Skeens
+## **Authors:** Wyatt Cake, Chris Skeens
 
+### Definitions
 **Board game:** Any game in which pieces are moved in particular ways on a board marked with a pattern.
 
 **Campaign:** A series of interconnected adventures played out over multiple gaming sessions, led by the GM, providing a cohesive narrative experience for the player characters.
